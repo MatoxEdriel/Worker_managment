@@ -1,0 +1,12 @@
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/bin/Debug/net9.0/Domain.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.sourcelink.json
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Domain/obj/Debug/net9.0/ref/Domain.dll

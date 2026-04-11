@@ -1,0 +1,16 @@
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/bin/Debug/net9.0/Tasks.deps.json
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/bin/Debug/net9.0/Tasks.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/bin/Debug/net9.0/Tasks.pdb
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/bin/Debug/net9.0/Domain.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/bin/Debug/net9.0/Domain.pdb
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.csproj.AssemblyReference.cache
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.AssemblyInfoInputs.cache
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.AssemblyInfo.cs
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.csproj.CoreCompileInputs.cache
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.sourcelink.json
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.csproj.Up2Date
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/refint/Tasks.dll
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/Tasks.pdb
+/Users/ingcampoverde/RiderProjects/WorkerManagment/Tasks/obj/Debug/net9.0/ref/Tasks.dll
